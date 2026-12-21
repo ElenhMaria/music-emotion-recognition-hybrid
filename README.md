@@ -132,10 +132,10 @@ Deep learning models are often treated as black boxes. To understand *why* the h
   <img src="assets/explainable_ai.png" alt="Top 10 Most Important Acoustic Features" width="80%"/>
 </p>
 
-The top contributing features align closely with music theory:
-* **High-frequency Spectral Contrast (`Contrast_7`, `Contrast_6`):** Ranked #1 overall—helps distinguish sharp, energetic, or distorted textures (*Angry* / upbeat *Happy*) from smoother, softer instrumentation (*Calm* / *Sad*).
-* **Chroma features (`Chroma_10`, `Chroma_8`):** Capture tonal and harmonic structure (such as major vs. minor tonalities linked to musical valence).
-* **MFCCs (`MFCC_11`, `MFCC_16`, `MFCC_9`, `MFCC_14`, `MFCC_7`, `MFCC_10`):** Reflect timbral richness and vocal/instrumental texture.
+The top 10 contributing features are split evenly between timbral and harmonic descriptors:
+- **MFCCs (`MFCC_1`, `MFCC_10`, `MFCC_20`, `MFCC_16`, `MFCC_7`):** Hold the highest ranks overall (`MFCC_1` at 100%, `MFCC_10` at ~99%, `MFCC_20` at ~93%, `MFCC_16` at ~79%, and `MFCC_7` at ~70%)—reflecting timbral richness and vocal/instrumental texture.
+- **Chroma features (`Chroma_5`, `Chroma_8`, `Chroma_11`, `Chroma_7`, `Chroma_10`):** Account for the remaining half of the top 10 (`Chroma_5` at ~78%, with the rest around 68%–72%)—capturing tonal and harmonic structure (such as major vs. minor tonalities linked to musical valence).
+- **Spectral Contrast & Tempo:** Neither appears in the top 10 for this experiment, indicating that the acoustic branch relied primarily on timbre and harmony rather than spectral contrast or tempo.
 
 ---
 
@@ -193,5 +193,5 @@ You can read the complete thesis PDF (written in Greek) here:
 **[Anastasiou Eleni Maria]**  
 Τhesis advisor [Eftychios Protopapadakis]
 B.Sc. in [Applied Informatics-Computer Science and Technology], [University of Macedonia]  
-* GitHub: [@ElenhMaria](https://github.com/ElenhMaria)
-* LinkedIn: [Your LinkedIn Profile](https://www.linkedin.com/in/eleni-maria-anastasiou-708b73329)
+* GitHub: [https://github.com/ElenhMaria]
+* LinkedIn: [https://www.linkedin.com/in/eleni-maria-anastasiou-708b73329]
